@@ -21,13 +21,15 @@ core.register_on_placenode(function(pos, newnode, placer, oldnode, itemstack, po
 		local param2
 		local color = 0
 
-		if def.palette == "unifieddyes_palette_extended.png" and def.paramtype2 == "color" then
+		local paramtype2 = def.paramtype2
+		if def.palette == "unifieddyes_palette_extended.png" and paramtype2 == "color" then
 			param2 = 240
 			color = 240
-		elseif def.palette == "unifieddyes_palette_colorwallmounted.png" and def.paramtype2 == "colorwallmounted" then
+		elseif def.palette == "unifieddyes_palette_colorwallmounted.png" and paramtype2 == "colorwallmounted" then
 			param2 = newnode.param2 % 8
 		-- it's a split palette
-		elseif string.find(def.palette, "unifieddyes_palette_") and def.paramtype2 == "colorfacedir" then
+		-- both colordegrotate and colorfacedir use 3 bits for color
+		elseif string.find(def.palette, "unifieddyes_palette_") and (paramtype2 == "colorfacedir" or paramtype2 == "colordegrotate") then
 			param2 = newnode.param2 % 32
 		end
 
@@ -176,11 +178,12 @@ function unifieddyes.on_dig(pos, node, digger)
 	local def = core.registered_items[node.name]
 	local del_color
 
-	if def.paramtype2 == "color" and param2 == 240 and def.palette == "unifieddyes_palette_extended.png" then
+	local paramtype2 = def.paramtype2
+	if paramtype2 == "color" and param2 == 240 and def.palette == "unifieddyes_palette_extended.png" then
 		del_color = true
 	elseif
-		(def.paramtype2 == "colorwallmounted" or def.paramtype2 == "colorfacedir")
-		and core.strip_param2_color(param2, def.paramtype2) == 0
+		(paramtype2 == "colorwallmounted" or paramtype2 == "colorfacedir" or paramtype2 == "colordegrotate")
+		and core.strip_param2_color(param2, paramtype2) == 0
 		and string.find(def.palette, "unifieddyes_palette_")
 	then
 		del_color = true

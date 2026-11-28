@@ -2,7 +2,7 @@
 
 local S = core.get_translator("unifieddyes")
 
-function unifieddyes.on_airbrush(itemstack, player, pointed_thing)
+function unifieddyes.on_airbrush(_itemstack, player, pointed_thing)
 	local player_name = player:get_player_name()
 	local painting_with = nil
 
@@ -29,7 +29,7 @@ function unifieddyes.on_airbrush(itemstack, player, pointed_thing)
 				local r = tonumber(string.sub(hexcolor, 1, 2), 16)
 				local g = tonumber(string.sub(hexcolor, 3, 4), 16)
 				local b = tonumber(string.sub(hexcolor, 5, 6), 16)
-				player:set_sky({ r = r, g = g, b = b, a = 255 }, "plain")
+				player:set_sky({ type = "plain", base_color = { r = r, g = g, b = b, a = 255 } })
 			end
 		end
 		return

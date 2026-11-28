@@ -171,23 +171,26 @@ core.after(0, function()
 	end
 end)
 
-function unifieddyes.on_dig(pos, node, digger)
-	local param2 = core.get_node(pos).param2
-	local def = core.registered_items[node.name]
-	local del_color
-
-	if
-		(def.paramtype2 == "color" and param2 == 240 and def.palette == "unifieddyes_palette_extended.png")
-		or (
-			(def.paramtype2 == "colorwallmounted" or def.paramtype2 == "colorfacedir")
-			and core.strip_param2_color(param2, def.paramtype2) == 0
-			and string.find(def.palette, "unifieddyes_palette_")
-		)
-	then
-		del_color = true
+local function should_drop_uncolored(nodename, param2)
+	local def = core.registered_items[nodename]
+	if not def or type(def.palette) ~= "string" then
+		return false
 	end
 
-	if del_color then
+	if def.paramtype2 == "color" then
+		return param2 == 240 and def.palette == "unifieddyes_palette_extended.png"
+	elseif def.paramtype2 == "colorwallmounted" or def.paramtype2 == "colorfacedir" then
+		return core.strip_param2_color(param2, def.paramtype2) == 0
+			and string.find(def.palette, "unifieddyes_palette_", 1, true) ~= nil
+	end
+
+	return false
+end
+
+function unifieddyes.on_dig(pos, node, digger)
+	local param2 = core.get_node(pos).param2
+
+	if should_drop_uncolored(node.name, param2) then
 		return node_dig_without_color(pos, node, digger)
 	else
 		return core.node_dig(pos, node, digger)
@@ -195,22 +198,7 @@ function unifieddyes.on_dig(pos, node, digger)
 end
 
 function unifieddyes.preserve_metadata(_pos, oldnode, _oldmeta, drops)
-	local param2 = oldnode.param2
-	local def = core.registered_items[oldnode.name]
-	local del_color
-
-	if
-		(def.paramtype2 == "color" and param2 == 240 and def.palette == "unifieddyes_palette_extended.png")
-		or (
-			(def.paramtype2 == "colorwallmounted" or def.paramtype2 == "colorfacedir")
-			and core.strip_param2_color(param2, def.paramtype2) == 0
-			and string.find(def.palette, "unifieddyes_palette_")
-		)
-	then
-		del_color = true
-	end
-
-	if del_color then
+	if should_drop_uncolored(oldnode.name, oldnode.param2) then
 		for _, stack in ipairs(drops) do
 			stack:get_meta():set_string("palette_index", "")
 		end

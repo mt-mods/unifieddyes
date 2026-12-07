@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: unifieddyes\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-21 18:00-0500\n"
-"PO-Revision-Date: 2026-12-07 01:28+0000\n"
+"PO-Revision-Date: 2026-12-07 05:55+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "unifieddyes/de/>\n"
@@ -50,7 +50,7 @@ msgstr "Abbrechen"
 
 #: airbrush.lua:387
 msgid "Accept"
-msgstr "Übernehmen"
+msgstr "Akzeptieren"
 
 #: airbrush.lua:392
 msgid "Show Available"
@@ -90,7 +90,7 @@ msgstr "Blassorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Faint Amber Dye"
-msgstr "Blassbernsteinener Farbstoff"
+msgstr "Blassbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Faint Yellow Dye"
@@ -146,7 +146,7 @@ msgstr "Blassblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Faint Indigo Dye"
-msgstr "Blassindogoblauer Farbstoff"
+msgstr "Blassindigoblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Faint Violet Dye"
@@ -186,7 +186,7 @@ msgstr "Pastellorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Pastel Amber Dye"
-msgstr "Pastellbernsteinener Farbstoff"
+msgstr "Pastellbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Pastel Yellow Dye"
@@ -282,7 +282,7 @@ msgstr "Hellorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Light Amber Dye"
-msgstr "Hellbernsteinener Farbstoff"
+msgstr "Hellbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Light Yellow Dye"
@@ -366,99 +366,99 @@ msgstr "Hellkarmesinroter Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Red Dye"
-msgstr ""
+msgstr "Leuchtroter Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Vermilion Dye"
-msgstr ""
+msgstr "Leuchtzinnoberroter Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Orange Dye"
-msgstr ""
+msgstr "Leuchtorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Amber Dye"
-msgstr ""
+msgstr "Leuchtbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Yellow Dye"
-msgstr ""
+msgstr "Leuchtgelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Lime Dye"
-msgstr ""
+msgstr "Leuchtlindgrüner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Chartreuse Dye"
-msgstr ""
+msgstr "Leuchtzitronengelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Harlequin Dye"
-msgstr ""
+msgstr "Leuchtharlekingrüner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Green Dye"
-msgstr ""
+msgstr "Leuchtgrüner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Malachite Dye"
-msgstr ""
+msgstr "Leuchtmalachirtgrüner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Spring Dye"
-msgstr ""
+msgstr "Leuchtfrühlingsgrüner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Turquoise Dye"
-msgstr ""
+msgstr "Leuchttürkiser Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Cyan Dye"
-msgstr ""
+msgstr "Leuchtzyaner Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Cerulean Dye"
-msgstr ""
+msgstr "Leuchtcölinblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Azure Dye"
-msgstr ""
+msgstr "Leuchtazurblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Sapphire Dye"
-msgstr ""
+msgstr "Leuchtsaphirblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Blue Dye"
-msgstr ""
+msgstr "Leuchtblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Indigo Dye"
-msgstr ""
+msgstr "Leuchtindigoblauer Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Violet Dye"
-msgstr ""
+msgstr "Leuchtvioletter Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Mulberry Dye"
-msgstr ""
+msgstr "Leuchtmaulbeerener Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Magenta Dye"
-msgstr ""
+msgstr "Leuchtmagenta Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Fuchsia Dye"
-msgstr ""
+msgstr "Leuchtfuchsia Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Rose Dye"
-msgstr ""
+msgstr "Leuchtrosa Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Bright Crimson Dye"
-msgstr ""
+msgstr "Leuchtkarmesinroter Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Red Dye"
@@ -474,7 +474,7 @@ msgstr "Orange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Amber Dye"
-msgstr "Bernsteinener Farbstoff"
+msgstr "Bernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Yellow Dye"
@@ -546,7 +546,7 @@ msgstr "Magenta Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Fuchsia Dye"
-msgstr "Fuchsiafarbstoff"
+msgstr "Fuchsia Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Rose Dye"
@@ -570,7 +570,7 @@ msgstr "Mittelorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Medium Amber Dye"
-msgstr "Mittelbernsteinener Farbstoff"
+msgstr "Mittelbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Medium Yellow Dye"
@@ -666,7 +666,7 @@ msgstr "Dunkelorange Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Dark Amber Dye"
-msgstr "Dunkelbernsteinener Farbstoff"
+msgstr "Dunkelbernsteingelber Farbstoff"
 
 #: airbrush.lua:189 dyes-crafting.lua:40
 msgid "Dark Yellow Dye"
@@ -762,7 +762,7 @@ msgstr "Orange Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Amber Dye (low saturation)"
-msgstr "Bernsteinener Farbstoff (geringe Sättigung)"
+msgstr "Bernsteingelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Yellow Dye (low saturation)"
@@ -858,7 +858,7 @@ msgstr "Mittelorange Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Amber Dye (low saturation)"
-msgstr "Mittelbernsteinener Farbstoff (geringe Sättigung)"
+msgstr "Mittelbernsteingelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Yellow Dye (low saturation)"
@@ -866,175 +866,175 @@ msgstr "Mittelgelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Lime Dye (low saturation)"
-msgstr "Mittelgelbgruener Farbstoff (geringe Saettigung)"
+msgstr "Mittellindgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Chartreuse Dye (low saturation)"
-msgstr ""
+msgstr "Mittelzitronengelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Harlequin Dye (low saturation)"
-msgstr ""
+msgstr "Mittelharlekingrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Green Dye (low saturation)"
-msgstr "Mittelgruener Farbstoff (geringe Saettigung)"
+msgstr "Mittelgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Malachite Dye (low saturation)"
-msgstr ""
+msgstr "Mittelmalachitgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Spring Dye (low saturation)"
-msgstr ""
+msgstr "Mittelfrühlingsgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Turquoise Dye (low saturation)"
-msgstr ""
+msgstr "Mitteltürkiser Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Cyan Dye (low saturation)"
-msgstr "Mitteltuerkiser Farbstoff (geringe Saettigung)"
+msgstr "Mittelzyaner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Cerulean Dye (low saturation)"
-msgstr ""
+msgstr "Mittelcölinblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Azure Dye (low saturation)"
-msgstr ""
+msgstr "Mittelazurblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Sapphire Dye (low saturation)"
-msgstr ""
+msgstr "Mittelsaphirblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Blue Dye (low saturation)"
-msgstr "Mittelblauer Farbstoff (geringe Saettigung)"
+msgstr "Mittelblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Indigo Dye (low saturation)"
-msgstr ""
+msgstr "Mittelindogoblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Violet Dye (low saturation)"
-msgstr "Mittelvioletter Farbstoff (geringe Saettigung)"
+msgstr "Mittelvioletter Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Mulberry Dye (low saturation)"
-msgstr ""
+msgstr "Mittelmaulbeerener Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Magenta Dye (low saturation)"
-msgstr "Mittelmagenta Farbstoff (geringe Saettigung)"
+msgstr "Mittelmagenta Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Fuchsia Dye (low saturation)"
-msgstr ""
+msgstr "Mittelfuchsia Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Rose Dye (low saturation)"
-msgstr ""
+msgstr "Mittelrosa Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Medium Crimson Dye (low saturation)"
-msgstr ""
+msgstr "Mittelkarmesinroter Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Red Dye (low saturation)"
-msgstr "Dunkelroter Farbstoff (geringe Saettigung)"
+msgstr "Dunkelroter Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Vermilion Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelzinnoberroter Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Orange Dye (low saturation)"
-msgstr "Dunkeloranger Farbstoff (geringe Saettigung)"
+msgstr "Dunkelorange Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Amber Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelbernsteingelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Yellow Dye (low saturation)"
-msgstr "Dunkelgelber Farbstoff (geringe Saettigung)"
+msgstr "Dunkelgelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Lime Dye (low saturation)"
-msgstr "Gelbgruenerlime Farbstoff (geringe Saettigung)"
+msgstr "Dunkellindgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Chartreuse Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelzitronengelber Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Harlequin Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelharlekingrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Green Dye (low saturation)"
-msgstr "Dunkelgruener Farbstoff (geringe Saettigung)"
+msgstr "Dunkelgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Malachite Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelmalachitgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Spring Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelfrühlingsgrüner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Turquoise Dye (low saturation)"
-msgstr ""
+msgstr "Dunkeltürkiser Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Cyan Dye (low saturation)"
-msgstr "Dunkeltuerkiser Farbstoff (geringe Saettigung)"
+msgstr "Dunkelzyaner Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Cerulean Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelcölinblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Azure Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelazurblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Sapphire Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelsaphirblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Blue Dye (low saturation)"
-msgstr "Dunkelblauer Farbstoff (geringe Saettigung)"
+msgstr "Dunkelblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Indigo Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelindigoblauer Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Violet Dye (low saturation)"
-msgstr "Dunkelvioletter Farbstoff (geringe Saettigung)"
+msgstr "Dunkelvioletter Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Mulberry Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelmaulbeerener Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Magenta Dye (low saturation)"
-msgstr "Dunkelmagenta Farbstoff (geringe Saettigung)"
+msgstr "Dunkelmagenta Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Fuchsia Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelfuchsia Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Rose Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelrosa Farbstoff (geringe Sättigung)"
 
 #: airbrush.lua:189 dyes-crafting.lua:62
 msgid "Dark Crimson Dye (low saturation)"
-msgstr ""
+msgstr "Dunkelkarmesinroter Farbstoff (geringe Sättigung)"
 
 #: dyes-crafting.lua:79
 msgid "Grey Dye #1"
@@ -1230,4 +1230,4 @@ msgstr "Himmelblauer Farbstoff (geringe Sättigung)"
 
 #: template.txt
 msgid "Red-violet Dye (low saturation)"
-msgstr "Rotvioletter Farbstoff (geringe Saettigung)"
+msgstr "Rotvioletter Farbstoff (geringe Sättigung)"

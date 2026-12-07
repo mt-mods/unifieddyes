@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: unifieddyes\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-21 18:00-0500\n"
-"PO-Revision-Date: 2026-12-07 05:55+0000\n"
+"PO-Revision-Date: 2026-12-07 15:41+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "unifieddyes/de/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 
 #: airbrush.lua:228
 msgid "Select a color:"
-msgstr "Wähle eine Farbe:"
+msgstr "Wählen Sie eine Farbe:"
 
 #: airbrush.lua:240
 msgid "(Right-clicked a node that supports all 256 colors, showing them all)"
@@ -38,11 +38,11 @@ msgstr "Farbstoffe"
 
 #: airbrush.lua:371
 msgid "Your selection:"
-msgstr "Deine Auswahl:"
+msgstr "Ihre Auswahl:"
 
 #: airbrush.lua:384
 msgid "Your selection"
-msgstr "Deine Auswahl"
+msgstr "Ihre Auswahl"
 
 #: airbrush.lua:387
 msgid "Cancel"
